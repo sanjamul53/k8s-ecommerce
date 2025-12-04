@@ -1,0 +1,20 @@
+
+# pvc
+  kubectl apply -f ./k8s/products-db.yaml
+
+# build images
+
+    eval $(minikube docker-env)
+
+    docker build -t foodshop-products-dev:latest ./products
+    docker build -t foodshop-auth-dev:latest ./auth
+    docker build -t foodshop-orders-dev:latest ./orders
+    docker build -t foodshop-frontend-dev:latest ./frontend
+
+
+
+skaffold dev
+
+
+
+tsconfig.tsbuildinfo
